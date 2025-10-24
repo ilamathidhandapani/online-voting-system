@@ -1,0 +1,11 @@
+VOTERID	VOTER NAME    AGE	PASSWORD	        ROLE
+IND01	ANITHA	      39        IND001	                Voter            
+IND02	ANU	      23	IND002	                Voter
+IND03	PRABHA	     39	        IND003	                Voter
+IND04	PRIYA	     44	        IND004	                Voter
+IND05	INDIRA	     48	        IND005	                Voter
+IND06	SETHU	     21	        IND007	                Voter
+IND07	PREM	     27	        IND008	                Voter
+IND08	AJAY	     23	        IND123	                Voter
+IND09	VISWA	     36	        IND231	                Voter
+IND10	AMITHA	     18	        IND982	                Voter
